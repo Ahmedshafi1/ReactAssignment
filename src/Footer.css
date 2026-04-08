@@ -1,0 +1,158 @@
+/* Footer.css */
+.footer {
+  width: 100%;
+  background: #0a192f;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 4rem 2rem 2rem;
+  border-top: 1px solid rgba(100, 255, 218, 0.2);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.footer-features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.feature-item {
+  color: #64ffda;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.footer-description {
+  text-align: center;
+  color: #ccd6f6;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.5;
+}
+
+.footer-btn {
+  display: block;
+  margin: 0 auto 3rem;
+  background: #64ffda;
+  color: #0a192f;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.footer-btn:hover {
+  background: #4cdbb8;
+  transform: scale(1.02);
+}
+
+.footer-divider {
+  border: 0;
+  height: 1px;
+  background: rgba(100, 255, 218, 0.2);
+  margin: 2rem 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.brand-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #64ffda;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #ccd6f6;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #64ffda;
+}
+
+.footer-legal {
+  text-align: right;
+}
+
+.footer-legal p {
+  color: #8892b0;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.legal-links {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.legal-links a {
+  color: #8892b0;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.legal-links a:hover {
+  color: #64ffda;
+}
+
+.separator {
+  color: #8892b0;
+}
+
+
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: #112240;
+  border-radius: 50%;
+  color: #64ffda;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(100, 255, 218, 0.3);
+}
+
+.social-icon:hover {
+  background: #64ffda;
+  color: #0a192f;
+  transform: translateY(-3px);
+}
